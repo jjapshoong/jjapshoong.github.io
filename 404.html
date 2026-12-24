@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>JJAPSHOONG</title>
+<script>
+  var m = /^\/([a-z0-9_]{3,20})\/?$/.exec(location.pathname);
+  if (m) {
+    location.replace('/?room=' + encodeURIComponent(m[1]));
+  } else {
+    location.replace('/');
+  }
+</script>
+</head>
+<body></body>
+</html>
